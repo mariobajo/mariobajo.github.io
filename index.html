@@ -89,6 +89,7 @@ nav.top .links a:hover{color:#fff;text-decoration:underline}
 .selh{font:600 14px Inter,sans-serif;color:var(--mute);margin:0 0 12px}
 .sel2{margin:36px 0 0}
 .spg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.spg>.sp:last-child:nth-child(odd){grid-column:1/-1}
 .sp{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;background:var(--bg);border:1px solid var(--rule);border-top:3px solid var(--tealx);border-radius:2px;padding:18px}
 .spc{width:96px;height:auto;border:1px solid var(--rule);box-shadow:0 4px 12px rgba(0,0,0,.18)}
 .spj{margin:0 0 6px;font-size:13px;color:var(--tealx);font-weight:500}
@@ -420,6 +421,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
     <div class="selpub" id="selected">
       <p class="selh"><span class="E">Selected publications</span><span class="S">Publicaciones destacadas</span></p>
       <div class="spg">
+      <article class="sp">
+        <img class="spc" src="img/pubs/jfds-2026-cover.jpg" alt="" width="96" height="122" loading="lazy">
+        <div>
+          <p class="spj">The Journal of Financial Data Science · 2026</p>
+          <h3>Hierarchical Core-Orbital Allocation: Decoupling Clustering from Optimization in Portfolio Construction</h3>
+          <p class="spa E">Separates statistical clustering from the allocation decision: representative core assets, chosen within homogeneous clusters, are allocated under any rule the investor specifies, and their weights are then passed to the orbital assets of each cluster. On a broad US dollar bond universe, out of sample, it matches the risk-adjusted performance of Nested Clustered Optimization with greater diversification.</p>
+          <p class="spa S">Separa el clustering estadístico de la decisión de asignación: los activos núcleo, elegidos dentro de clústeres homogéneos, se asignan con la regla que fije el inversor, y sus pesos se reparten después entre los activos orbitales de cada clúster. En un amplio universo de bonos en dólares, fuera de muestra, iguala la rentabilidad ajustada al riesgo de Nested Clustered Optimization con mayor diversificación.</p>
+          <p class="spl"><a href="https://doi.org/10.3905/jfds.2026.024">DOI →</a></p>
+        </div>
+      </article>
       <article class="sp">
         <img class="spc" src="img/pubs/jfi-2026-cover.jpg" alt="" width="96" height="124" loading="lazy">
         <div>
