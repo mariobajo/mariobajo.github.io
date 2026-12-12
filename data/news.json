@@ -1,5 +1,11 @@
 [
   {
+    "when": "2026-12",
+    "en": "Published online: \"Hierarchical Core-Orbital Allocation: Decoupling Clustering from Optimization in Portfolio Construction\", The Journal of Financial Data Science.",
+    "es": "Publicado online: \"Hierarchical Core-Orbital Allocation: Decoupling Clustering from Optimization in Portfolio Construction\", The Journal of Financial Data Science.",
+    "url": "https://doi.org/10.3905/jfds.2026.024"
+  },
+  {
     "when": "forthcoming",
     "en": "Accepted: \"The Market Sets the Yardstick: A State-Contingent Standard for Evaluating Institutional Portfolios\", The Journal of Investing (2027).",
     "es": "Aceptado: \"The Market Sets the Yardstick: A State-Contingent Standard for Evaluating Institutional Portfolios\", The Journal of Investing (2027).",
@@ -10,11 +16,6 @@
     "en": "Published online: \"Harvesting Term and Credit Risk Premia: A Regime-Based Fixed-Income Allocation Framework\", The Journal of Fixed Income.",
     "es": "Publicado online: \"Harvesting Term and Credit Risk Premia: A Regime-Based Fixed-Income Allocation Framework\", The Journal of Fixed Income.",
     "url": "https://doi.org/10.3905/jfi.2026.029"
-  },
-  {
-    "when": "forthcoming",
-    "en": "Accepted: \"Hierarchical Core-Orbital Allocation: Decoupling Clustering from Optimization in Portfolio Construction\", The Journal of Financial Data Science (2027).",
-    "es": "Aceptado: \"Hierarchical Core-Orbital Allocation: Decoupling Clustering from Optimization in Portfolio Construction\", The Journal of Financial Data Science (2027)."
   },
   {
     "when": "forthcoming",
